@@ -83,6 +83,7 @@ a {
 
 section {
   padding: 56px 0;
+  scroll-margin-top: 76px;
 }
 
 .eyebrow {
@@ -160,6 +161,7 @@ section {
 }
 
 .main-nav a {
+  flex: none;
   text-decoration: none;
   font: 600 14px/1 var(--font-body);
   color: rgba(247, 242, 230, 0.88);
@@ -1046,4 +1048,268 @@ table.area-tbl {
   color: var(--zakayo-gold);
   font-size: 24px;
   cursor: pointer;
+}
+
+/* ---------------- Mobile & Tablet Responsive Polish ---------------- */
+.btn,
+.hero-scene-tabs button,
+.mood-pills button,
+.views button,
+.filter-pills button,
+.cad-tabs button {
+  flex: none;
+}
+
+@media (max-width: 1080px) {
+  section {
+    scroll-margin-top: 112px;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    row-gap: 8px;
+    padding-block: 10px;
+  }
+
+  .main-nav {
+    order: 3;
+    flex: 1 0 100%;
+    gap: 16px;
+    padding-top: 6px;
+    border-top: 1px solid rgba(203, 176, 119, 0.2);
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 760px) {
+  section {
+    padding: 38px 0;
+  }
+
+  .wrap {
+    padding-inline: 14px;
+  }
+
+  .brand-emblem {
+    height: 36px;
+  }
+
+  .brand-words strong {
+    font-size: 18px;
+    letter-spacing: 0.15em;
+  }
+
+  .brand-words span {
+    font-size: 8.5px;
+    letter-spacing: 0.26em;
+  }
+
+  .theme-btn {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+
+  .main-nav {
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 13.5px;
+    padding: 6px 2px;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-grid {
+    padding-block: 26px 22px;
+    gap: 14px;
+  }
+
+  .hero-crest-box {
+    width: 104px;
+    padding: 10px 12px;
+    border-radius: 12px;
+  }
+
+  .hero-pill {
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    line-height: 1.35;
+    white-space: normal;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(30px, 8.5vw, 42px);
+  }
+
+  .hero-copy p {
+    font-size: 14.5px;
+    line-height: 1.52;
+    margin-bottom: 14px;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .btn-group {
+    width: 100%;
+  }
+
+  .hero .btn-group .btn {
+    flex: 1 1 calc(50% - 6px);
+    justify-content: center;
+    text-align: center;
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+
+  .hero-scene-tabs,
+  .filter-pills,
+  .cad-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 3px;
+  }
+
+  .hero-scene-tabs::-webkit-scrollbar,
+  .filter-pills::-webkit-scrollbar,
+  .cad-tabs::-webkit-scrollbar,
+  .views::-webkit-scrollbar {
+    display: none;
+  }
+
+  .figs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .figs > div {
+    padding: 14px;
+  }
+
+  .figs b {
+    font-size: 20px;
+  }
+
+  .figs span {
+    font-size: 12.5px;
+  }
+
+  .model-topbar {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .model-title {
+    font-size: 13.5px;
+  }
+
+  .mood-pills {
+    width: 100%;
+  }
+
+  .mood-pills button {
+    flex: 1 1 0;
+    text-align: center;
+    padding: 7px 8px;
+  }
+
+  #view {
+    height: min(62vh, 470px);
+    min-height: 380px;
+  }
+
+  .hint {
+    display: none;
+  }
+
+  .tour-caption-card {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    max-width: none;
+    padding: 9px 12px;
+  }
+
+  .tour-caption-card strong {
+    font-size: 14px;
+  }
+
+  .tour-caption-card p {
+    font-size: 12px;
+  }
+
+  .views {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+
+  .views button {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 12.5px;
+  }
+
+  .cad-drawer {
+    padding: 14px;
+  }
+
+  #apt-roof,
+  #apt {
+    min-width: 580px;
+  }
+
+  .mats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .mats div {
+    min-height: 96px;
+    padding: 13px;
+    font-size: 14px;
+  }
+
+  .note-card {
+    padding: 16px;
+  }
+
+  .note-card .btn-group .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-box img {
+    max-height: 74vh;
+  }
+
+  .lb-close {
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
 }
