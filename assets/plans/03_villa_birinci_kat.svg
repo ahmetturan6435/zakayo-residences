@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="poolGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35b8c4"/>
+      <stop offset="100%" stop-color="#198896"/>
+    </linearGradient>
+    <linearGradient id="lawnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dcecd2"/>
+      <stop offset="100%" stop-color="#c6dfb8"/>
+    </linearGradient>
+    <pattern id="woodHatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#d9b48a"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#a67240" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="travHatch" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#ece2cf"/>
+      <line x1="0" y1="5" x2="14" y2="5" stroke="#d5c3a5" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="solarHatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#1b2b44"/>
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#466899" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="820" fill="#faf8f4"/>
+  <rect x="20" y="20" width="1240" height="780" rx="6" fill="none" stroke="#23201c" stroke-width="2"/>
+  <rect x="20" y="20" width="1240" height="74" fill="#1f1c18"/>
+  <text x="44" y="54" fill="#f7f3eb" font-size="22" font-weight="700">VİLLA_160 — 1. KAT PLANI (90° HONLU TRAVERTEN KÜTLE, İKİ KATLI PORTAL GALERİ & KÖŞE CAMLAR)</text>
+  <text x="44" y="78" fill="#d4b48a" font-size="13" font-weight="500">14,00 × 7,07 m Keskin Köşeli Honlu Traverten Plak • Köşe Dönüşlü Koyu Bronz Panoramik Doğramalar & İki Katlı Giriş Galeri Boşluğu</text>
+  <rect x="1030" y="32" width="110" height="50" rx="4" fill="#2e2923" stroke="#8a6d46"/>
+  <text x="1085" y="53" fill="#c9b89e" font-size="10" text-anchor="middle">ÖLÇEK</text>
+  <text x="1085" y="73" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1 : 50</text>
+  <rect x="1154" y="32" width="88" height="50" rx="4" fill="#9e6b3b"/>
+  <text x="1198" y="53" fill="#f7e9d7" font-size="10" text-anchor="middle">PAFTA</text>
+  <text x="1198" y="74" fill="#ffffff" font-size="18" font-weight="800" text-anchor="middle">A-03</text>
+
+<rect x="130.0" y="175.0" width="988.4" height="483.0" fill="#f6f3ec" stroke="#b9ae9c" stroke-dasharray="5,4"/>
+<rect x="135.6" y="218.4" width="784.0" height="395.9" fill="url(#travHatch)" stroke="#8c5523" stroke-width="2.5"/>
+<rect x="153.5" y="224.0" width="756.0" height="383.6" fill="#ffffff" stroke="#1f1c18" stroke-width="3.8"/>
+<rect x="211.2" y="218.4" width="56.0" height="184.8" fill="#c9ae88" stroke="#c88428" stroke-width="2.2"/>
+<rect x="267.2" y="235.2" width="120.4" height="137.2" fill="#faf6ef" stroke="#8c5523" stroke-dasharray="5,3"/>
+<text x="327.1" y="305.2" font-size="10.5" font-weight="700" text-anchor="middle" fill="#7c4d1e">GALERİ BOŞLUĞU</text>
+<line x1="622.8" y1="224.0" x2="622.8" y2="607.6" stroke="#23201c" stroke-width="2.2"/>
+<line x1="153.5" y1="403.2" x2="622.8" y2="403.2" stroke="#23201c" stroke-width="2.2"/>
+<line x1="432.4" y1="224.0" x2="432.4" y2="607.6" stroke="#23201c" stroke-width="2.0"/>
+<text x="771.2" y="403.2" font-size="14" font-weight="700" text-anchor="middle" fill="#1f1c18">EBEVEYN SÜİTİ (MASTER SUITE)</text>
+<text x="771.2" y="428.4" font-size="11" text-anchor="middle" fill="#6b5b47">35,2 m² • Giyinme + Banyo + 6,05 m Koyu Bronz Sürme Cam</text>
+<text x="292.4" y="498.4" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1f1c18">ÖN KÖŞE SÜİT (23,8 m²)</text>
+<text x="292.4" y="526.4" font-size="10.5" text-anchor="middle" fill="#1c7da5">90° Köşe Dönüşlü Panoramik Cam</text>
+<text x="527.6" y="310.8" font-size="11.5" font-weight="700" text-anchor="middle" fill="#1f1c18">YATAK ODASI 3 (19,4 m²)</text>
+<text x="527.6" y="512.4" font-size="11" font-weight="700" text-anchor="middle" fill="#1f1c18">MERDİVEN &amp; GENEL BANYO</text>
+<line x1="153.5" y1="407.1" x2="153.5" y2="607.6" stroke="#1c96c5" stroke-width="7"/>
+<line x1="153.5" y1="607.6" x2="331.6" y2="607.6" stroke="#1c96c5" stroke-width="7"/>
+<line x1="260.5" y1="253.7" x2="260.5" y2="367.9" stroke="#1c96c5" stroke-width="6.5"/>
+<line x1="909.5" y1="246.4" x2="909.5" y2="585.2" stroke="#1c96c5" stroke-width="7"/>
+<line x1="443.6" y1="224.0" x2="846.8" y2="224.0" stroke="#1c96c5" stroke-width="6"/>
+<line x1="527.6" y1="607.6" x2="835.6" y2="607.6" stroke="#1c96c5" stroke-width="6"/>
+<g stroke="#5c4b37" stroke-width="1.1" fill="#3a2f23" font-size="11" font-weight="600"><line x1="135.6" y1="700.0" x2="919.6" y2="700.0"/><line x1="135.6" y1="695.0" x2="135.6" y2="705.0"/><line x1="919.6" y1="695.0" x2="919.6" y2="705.0"/><text x="527.6" y="694.0" stroke="none" text-anchor="middle">14,00 m 90° HONLU TRAVERTEN 1. KAT KÜTLESİ (2700K SAÇAK ALTI LED ŞERİTLİ)</text></g>
+<g stroke="#5c4b37" stroke-width="1.1" fill="#3a2f23" font-size="11" font-weight="600"><line x1="92.0" y1="218.4" x2="92.0" y2="614.3"/><line x1="87.0" y1="218.4" x2="97.0" y2="218.4"/><line x1="87.0" y1="614.3" x2="97.0" y2="614.3"/><text x="84.0" y="416.4" stroke="none" text-anchor="middle" transform="rotate(-90 84.0 416.4)">7,07 m KÜTLE GENİŞLİĞİ</text></g>
+</svg>

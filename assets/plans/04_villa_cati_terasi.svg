@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" width="1280" height="820" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="poolGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35b8c4"/>
+      <stop offset="100%" stop-color="#198896"/>
+    </linearGradient>
+    <linearGradient id="lawnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dcecd2"/>
+      <stop offset="100%" stop-color="#c6dfb8"/>
+    </linearGradient>
+    <pattern id="woodHatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#d9b48a"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#a67240" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="travHatch" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#ece2cf"/>
+      <line x1="0" y1="5" x2="14" y2="5" stroke="#d5c3a5" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="solarHatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#1b2b44"/>
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#466899" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="820" fill="#faf8f4"/>
+  <rect x="20" y="20" width="1240" height="780" rx="6" fill="none" stroke="#23201c" stroke-width="2"/>
+  <rect x="20" y="20" width="1240" height="74" fill="#1f1c18"/>
+  <text x="44" y="54" fill="#f7f3eb" font-size="22" font-weight="700">VİLLA_160 — IBIZA DÜZ ÇATI TERASI, GİZLİ GÜNEŞ PANELİ, TRAVERTEN JAKUZİ & TİK PERGOLA PLANI</text>
+  <text x="44" y="78" fill="#d4b48a" font-size="13" font-weight="500">90° Honlu Traverten Parapet Arkası Gizli Solar (0,45..2,75 m) • 7,20 m Portal Kulesi • Arka 47 m² Tik Teras, Jakuzi & 9 Kirişli Tik Pergola</text>
+  <rect x="1030" y="32" width="110" height="50" rx="4" fill="#2e2923" stroke="#8a6d46"/>
+  <text x="1085" y="53" fill="#c9b89e" font-size="10" text-anchor="middle">ÖLÇEK</text>
+  <text x="1085" y="73" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1 : 50</text>
+  <rect x="1154" y="32" width="88" height="50" rx="4" fill="#9e6b3b"/>
+  <text x="1198" y="53" fill="#f7e9d7" font-size="10" text-anchor="middle">PAFTA</text>
+  <text x="1198" y="74" fill="#ffffff" font-size="18" font-weight="800" text-anchor="middle">A-04</text>
+
+<rect x="135.6" y="218.4" width="784.0" height="395.9" fill="url(#travHatch)" stroke="#23201c" stroke-width="2.5"/>
+<rect x="211.2" y="218.4" width="56.0" height="184.8" fill="#c9ae88" stroke="#1f1c18" stroke-width="2"/>
+<rect x="155.2" y="257.6" width="128.8" height="330.4" fill="url(#solarHatch)" stroke="#0f1826" stroke-width="1.5"/>
+<text x="216.8" y="428.4" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-90 216.8 428.4)">TRAVERTEN PARAPET ARKASI SOLAR</text>
+<rect x="309.2" y="492.8" width="145.6" height="106.4" fill="#ffffff" stroke="#1f1c18" stroke-width="2.2"/>
+<text x="382.0" y="548.8" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1f1c18">ÇATI ÇIKIŞ KULESİ</text>
+<rect x="533.2" y="225.7" width="381.9" height="380.8" fill="url(#woodHatch)" stroke="#6e4720" stroke-width="2"/>
+<rect x="782.4" y="246.4" width="117.6" height="117.6" fill="url(#travHatch)" stroke="#7c705e" stroke-width="1.8"/>
+<rect x="792.5" y="256.5" width="97.4" height="97.4" fill="url(#poolGrad)"/>
+<text x="841.2" y="308.0" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle">TRAVERTEN JAKUZİ</text>
+<rect x="544.4" y="380.8" width="212.8" height="212.8" fill="none" stroke="#5c3614" stroke-width="3"/>
+<line x1="552.8" y1="383.6" x2="552.8" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="576.9" y1="383.6" x2="576.9" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="601.0" y1="383.6" x2="601.0" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="625.0" y1="383.6" x2="625.0" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="649.1" y1="383.6" x2="649.1" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="673.2" y1="383.6" x2="673.2" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="697.3" y1="383.6" x2="697.3" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="721.4" y1="383.6" x2="721.4" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<line x1="745.4" y1="383.6" x2="745.4" y2="590.8" stroke="#6e4119" stroke-width="3"/>
+<rect x="566.8" y="456.4" width="134.4" height="112.0" rx="4" fill="#f7f2e8" stroke="#857a6b" stroke-width="1.5"/>
+<text x="634.0" y="515.2" font-size="10.5" font-weight="700" text-anchor="middle" fill="#3a3127">9 KİRİŞLİ TİK PERGOLA &amp; LOUNGE</text>
+<g stroke="#5c4b37" stroke-width="1.1" fill="#3a2f23" font-size="11" font-weight="600"><line x1="135.6" y1="700.0" x2="533.2" y2="700.0"/><line x1="135.6" y1="695.0" x2="135.6" y2="705.0"/><line x1="533.2" y1="695.0" x2="533.2" y2="705.0"/><text x="334.4" y="694.0" stroke="none" text-anchor="middle">7,10 m ÖN PORTAL & GİZLİ SOLAR BÖLGE</text></g>
+<g stroke="#5c4b37" stroke-width="1.1" fill="#3a2f23" font-size="11" font-weight="600"><line x1="533.2" y1="700.0" x2="919.6" y2="700.0"/><line x1="533.2" y1="695.0" x2="533.2" y2="705.0"/><line x1="919.6" y1="695.0" x2="919.6" y2="705.0"/><text x="726.4" y="694.0" stroke="none" text-anchor="middle">6,90 m TİK ÇATI TERASI, JAKUZİ & PERGOLA</text></g>
+</svg>
