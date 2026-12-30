@@ -1,8 +1,4 @@
-/* ==========================================================================
-   ZAKAYO RESIDENCES — 2B Ölçekli Vektörel Planlar, Alan Grafiği & 3B WebGL Model
-   Orijinal Bali–Ibiza HTML yapısının Zakayo Residences (Honlu Roma Traverteni +
-   2700K LED Portal Villalar + Cam Önlü Otel Çatı Havuzu + Sıfır Palmiye) sürümü
-   ========================================================================== */
+/* ZAKAYO RESIDENCES — Architectural Presentation Styles & 3D Engine */
 (function () {
   const W = 52, L = 91.77, P = 8.625, Y0 = 9.2, PW = 8.625;
   const frame = (o, i, z0, z1, m) => [
@@ -62,7 +58,7 @@
   for (let i = 0; i < 7; i++) SITE.push([5.2 + i * 2.6, 0.6, 0.03, 5.3 + i * 2.6, 5, 0.035, 'line'], [31.2 + i * 2.6, 0.6, 0.03, 31.3 + i * 2.6, 5, 0.035, 'line']);
   for (let i = 0; i < 6; i++) { const y = 79.2 + i * 2.4; SITE.push([3.6, y, 0.03, 8, y + 0.1, 0.035, 'line'], [W - 8, y, 0.03, W - 3.6, y + 0.1, 0.035, 'line']); }
 
-  // ---------------- 2. Honed Roman Travertine + 2700K LED Portal Villa_160 ----------------
+  // ---------------- 2. Honed Roman Travertine + 2700K LED Portal Villa 160 ----------------
   const VILLA = [
     [0.0, 0.85, 0.0, 2.35, 3.65, 0.05, 'pad'],
     [0.0, 0.80, 0.04, 2.35, 0.85, 0.06, 'lamp'],
@@ -233,7 +229,7 @@
   for (const x of [23.9, 26, 28.1]) UMBRELLAS.push([x, 45.9, 0.09], [x, 75.3, 0.09]);
   for (const rx of [21.9, 25.3, 28.7]) UMBRELLAS.push([rx, 87.1, 10.72]);
 
-  // ---------------- 4. Programmatic 2D Vector SVG Plans (Original HTML architecture upgraded to v8) ----------------
+  // ---------------- 4. Programmatic 2D Vector SVG Plans (English) ----------------
   const NS = 'http://www.w3.org/2000/svg';
   function el(svg, tag, a) {
     const e = document.createElementNS(NS, tag);
@@ -272,7 +268,6 @@
       if (b[2] < 0 || b[5] - b[2] > 1.5) continue;
       rect(siteSvg, b[0], Y(b[1]), b[3], Y(b[4]), COL[b[6]] || '#ddd6c8');
     }
-    // 16 Honed Travertine Villas + 2700K Portal + Private Pools + 2.25 m Privacy Walls
     for (let k = 0; k < 8; k++) {
       const y0 = Y0 + k * P;
       for (const [wx0, sgn, lbl] of [[3.4, 1, 'V' + (k + 1)], [48.6, -1, 'V' + (k + 9)]]) {
@@ -290,7 +285,6 @@
         txt(siteSvg, vx(6.0), Y(y0 + 4.4), lbl, 1.32, { fill: '#1c241e', 'font-weight': 700 });
       }
     }
-    // North Hotel + South-Edge Glass-Front Rooftop Pool + East Square White Jacuzzi + 2 Teak-Pergola Penthouses
     rect(siteSvg, 8.0, Y(78.35), 44.0, Y(90.8), '#ffffff', { stroke: '#293423', 'stroke-width': 0.14 });
     rect(siteSvg, 18.8, Y(78.4), 33.2, Y(90.7), COL.deck);
     rect(siteSvg, 20.45, Y(78.25), 30.25, Y(83.6), COL.water, { stroke: '#9beeff', 'stroke-width': 0.18 });
@@ -304,49 +298,48 @@
       rect(siteSvg, pg0, Y(78.65), pg0 + 4.35, Y(83.1), '#c89b6e');
       txt(siteSvg, px0 + 3.8, Y(86.6), plb, 1.05, { fill: '#1c241e', 'font-weight': 700 });
     }
-    // Olive Trees ONLY (Zero palms)
     for (const [x, y, k] of TREES) el(siteSvg, 'circle', { cx: x, cy: Y(y), r: 1.55 * k, fill: '#5e7a42', opacity: 0.9 });
 
     const lab = (x, y, t, sz = 1.2, a = {}) => txt(siteSvg, x, Y(y), t, sz, { fill: '#1c241e', ...a });
-    lab(26, 60.5, 'Ortak Havuz (5,5×25 m)', 1.22, { transform: `rotate(-90 26 ${Y(60.5)})`, fill: '#ffffff', 'font-weight': 700 });
-    lab(26, 28.5, 'Zeytin Bahçesi', 1.2, { 'font-weight': 700, fill: '#1c2b18' });
-    lab(1.8, 45, 'Servis Yolu (3,2 m)', 1.1, { transform: `rotate(-90 1.8 ${Y(45)})`, fill: '#ffffff' });
-    lab(50.2, 45, 'Servis Yolu (3,2 m)', 1.1, { transform: `rotate(-90 50.2 ${Y(45)})`, fill: '#ffffff' });
-    lab(25.35, 80.9, 'Cam Önlü Çatı Havuzu', 0.88, { fill: '#052b35', 'font-weight': 700 });
-    lab(26, 89.5, 'Otel & Rezidans · 10 Süit', 0.95, { fill: '#ffffff', 'font-weight': 700 });
-    lab(13, 2.7, 'Misafir · 6 Araç', 1.0, { fill: '#ffffff' });
-    lab(39, 2.7, 'Misafir · 6 Araç', 1.0, { fill: '#ffffff' });
-    lab(26, -1.1, 'Güvenlikli Giriş & Nizamiye', 1.12, { 'font-weight': 700, fill: 'currentColor' });
+    lab(26, 60.5, 'Communal Pool (5.5 × 25 m)', 1.22, { transform: `rotate(-90 26 ${Y(60.5)})`, fill: '#ffffff', 'font-weight': 700 });
+    lab(26, 28.5, 'Olive Garden', 1.2, { 'font-weight': 700, fill: '#1c2b18' });
+    lab(1.8, 45, 'Service road (3.2 m)', 1.1, { transform: `rotate(-90 1.8 ${Y(45)})`, fill: '#ffffff' });
+    lab(50.2, 45, 'Service road (3.2 m)', 1.1, { transform: `rotate(-90 50.2 ${Y(45)})`, fill: '#ffffff' });
+    lab(25.35, 80.9, 'Glass-Front Roof Pool', 0.88, { fill: '#052b35', 'font-weight': 700 });
+    lab(26, 89.5, 'Hotel & Residences · 10 Units', 0.95, { fill: '#ffffff', 'font-weight': 700 });
+    lab(13, 2.7, 'Visitors · 6', 1.0, { fill: '#ffffff' });
+    lab(39, 2.7, 'Visitors · 6', 1.0, { fill: '#ffffff' });
+    lab(26, -1.1, 'Gated Entrance + Guardhouse', 1.12, { 'font-weight': 700, fill: 'currentColor' });
     const g = el(siteSvg, 'g', { style: 'color:var(--ink)' });
     scalebar(g, 0, L + 1.6, 10, 1.2);
     el(g, 'path', { d: `M${W - 1.5} ${L + 3.3} l1 -2.6 l1 2.6 z`, fill: 'currentColor' });
-    txt(g, W - 0.5, L + 0.2, 'K', 1.1, { 'font-weight': 700 });
+    txt(g, W - 0.5, L + 0.2, 'N', 1.1, { 'font-weight': 700 });
   }
 
   // 4B. Villa 3-Floor Inline Plans (#gf, #ff, #rf)
   const d = 0.5125, hy0 = 0.4 + d, hy1 = 7.2 + d;
   const GF_ROOMS = [
-    [0, 0, 6.8, 5.6, 'Panoramik Salon + Yemek'],
-    [2.6, 5.6, 6.8, 8.2, 'Açık Mutfak'],
-    [0, 5.6, 1.25, 9.5, 'Merdiven'],
-    [1.25, 5.6, 2.6, 7.6, 'Kiler'],
-    [1.25, 7.6, 2.6, 9.5, 'Banyo/WC'],
-    [0, 9.5, 3.1, 11.75, '2700K LED Portal Antre'],
-    [3.1, 8.2, 6.8, 11.75, 'Misafir Süiti / Oda 3'],
+    [0, 0, 6.8, 5.6, 'Panoramic Living + Dining'],
+    [2.6, 5.6, 6.8, 8.2, 'Open Kitchen'],
+    [0, 5.6, 1.25, 9.5, 'Stairs'],
+    [1.25, 5.6, 2.6, 7.6, 'Pantry'],
+    [1.25, 7.6, 2.6, 9.5, 'Bath / WC'],
+    [0, 9.5, 3.1, 11.75, '2700K LED Portal Entry'],
+    [3.1, 8.2, 6.8, 11.75, 'Bedroom 3 / Guest'],
   ];
   const FF_ROOMS = [
-    [0, 0, 6.8, 4.2, 'Ebeveyn Süiti (Havuz Cephe)'],
-    [2.6, 4.2, 6.8, 6.1, 'Ebeveyn Banyo'],
-    [0, 4.2, 1.25, 5.6, 'Giyinme'],
-    [0, 5.6, 1.25, 9.5, 'Merdiven'],
-    [1.25, 4.2, 2.6, 9.5, 'Galeri Hol'],
-    [2.6, 6.1, 6.8, 8.0, 'Genel Banyo'],
-    [2.6, 8.0, 6.8, 11.75, 'Köşe Camlı Oda 2'],
-    [0, 9.5, 2.6, 11.75, 'Portal Galeri Boşluğu'],
+    [0, 0, 6.8, 4.2, 'Master Suite (Pool View)'],
+    [2.6, 4.2, 6.8, 6.1, 'Master Bath'],
+    [0, 4.2, 1.25, 5.6, 'Closet'],
+    [0, 5.6, 1.25, 9.5, 'Stairs'],
+    [1.25, 4.2, 2.6, 9.5, 'Gallery Hall'],
+    [2.6, 6.1, 6.8, 8.0, 'Bathroom 2'],
+    [2.6, 8.0, 6.8, 11.75, 'Corner-Glazed Bedroom 2'],
+    [0, 9.5, 2.6, 11.75, 'Double-Height Void'],
   ];
   const RF_ROOMS = [
     [0, 0, 6.8, 5.6, ''],
-    [0, 5.6, 2.6, 9.6, 'Çatı Çıkış Kulesi'],
+    [0, 5.6, 2.6, 9.6, 'Stair Exit'],
     [2.6, 5.6, 6.8, 11.75, ''],
     [0, 9.6, 2.6, 11.75, ''],
   ];
@@ -371,30 +364,27 @@
     s.setAttribute('viewBox', '-0.6 -1.6 9.8 22.2');
     s.style.color = 'var(--ink)';
     const cx = PW / 2, ox = hy0, gx = (v) => v + d;
-    txt(s, cx, -0.85, 'Ortak Bahçe & 2,25 m Mahremiyet Sınırı ↑', 0.38, { fill: 'var(--pool)', 'font-weight': 700 });
+    txt(s, cx, -0.85, 'Communal garden & 2.25 m privacy wall ↑', 0.37, { fill: 'var(--pool)', 'font-weight': 700 });
     rect(s, 0, 0, PW, 17.65, 'none', { stroke: 'var(--mute)', 'stroke-width': 0.04, 'stroke-dasharray': '0.2 0.15' });
     if (mode === 'gf') {
       rect(s, 0, 3.6, hy0, 15.35, '#789e58');
       rect(s, hy1, 3.6, PW - 0.4, 15.35, '#789e58');
       for (let i = 0; i < 9; i++) { const y = 17.65 - (2.65 + i * 1.2); rect(s, 0.2, y - 0.5, 0.68, y, COL.stone); }
-      // Covered BBQ Veranda + Stepping Stones + Waterfall Private Pool + 2.25 m Fluted/Moss/LED Wall
       rect(s, 0.4, 0.22, PW - 0.4, 3.6, '#e7dcc8');
       rect(s, 1.0, 0.35, 7.6, 2.25, COL.coping);
       rect(s, 1.2, 0.50, 7.4, 2.10, COL.water);
-      txt(s, 4.3, 1.3, 'Şelaleli Özel Havuz 1,6 × 6,6 m', 0.34, { fill: '#052b35', 'font-weight': 700 });
-      // 2.25 m Privacy Wall at y=0..0.22
+      txt(s, 4.3, 1.3, 'Private waterfall pool 1.6 × 6.6 m', 0.33, { fill: '#052b35', 'font-weight': 700 });
       rect(s, 0, 0, PW, 0.22, '#5a3316');
       rect(s, 2.6, 0, 3.5, 0.22, '#2f7d28');
       rect(s, 5.4, 0, 6.3, 0.22, '#2f7d28');
       rect(s, PW - 0.4, 0.22, PW, 17.65, COL.hedge);
-      // Front Stepped Travertine LED Stairs (left) & Travertine Carport (right)
       rect(s, 0.85, 15.35, 4.3, 17.55, '#e8decb', { stroke: '#b8863b', 'stroke-width': 0.05 });
-      txt(s, 2.55, 16.45, 'LED Basamaklı Giriş', 0.31, { fill: '#4a351b', 'font-weight': 700 });
+      txt(s, 2.55, 16.45, 'LED Travertine Steps', 0.31, { fill: '#4a351b', 'font-weight': 700 });
       rect(s, 4.45, 15.35, 7.75, 17.65, COL.pad);
       rect(s, 4.85, 15.6, 7.35, 17.35, '#3b4047', { rx: 0.25 });
-      txt(s, 6.1, 16.48, 'SUV Otopark', 0.30, { fill: '#ffffff', 'font-weight': 600 });
+      txt(s, 6.1, 16.48, 'SUV Carport', 0.30, { fill: '#ffffff', 'font-weight': 600 });
       rect(s, -0.6, 17.65, PW + 0.6, 19.35, COL.road);
-      txt(s, cx, 18.5, 'Servis Yolu (3,2 m)', 0.40, { fill: '#ffffff', 'font-weight': 600 });
+      txt(s, cx, 18.5, 'Service road (3.2 m)', 0.40, { fill: '#ffffff', 'font-weight': 600 });
     } else {
       rect(s, hy0 - 0.12, 3.45, hy1 + 0.12, 15.5, '#dfd1b8');
     }
@@ -405,43 +395,42 @@
       rect(s, gx(3.2), 15.3, gx(6.6), 15.4, '#1c96c5');
     }
     if (mode === 'ff') {
-      // Highlight 90-deg corner wrap-around dark-bronze glazing + rear 6m panoramic glass
       rect(s, gx(0.6), 3.52, gx(6.6), 3.64, '#1c96c5');
       rect(s, gx(3.0), 15.32, gx(6.8), 15.45, '#1c96c5');
       rect(s, gx(6.74), 12.2, gx(6.86), 15.45, '#1c96c5');
-      txt(s, cx, 2.75, '6,05 m koyu bronz panoramik cam & cam korkuluk', 0.31, { fill: 'var(--mute)' });
+      txt(s, cx, 2.75, '6.05 m dark-bronze sliding glass & glass balcony', 0.31, { fill: 'var(--mute)' });
     }
     if (mode === 'rf') {
-      txt(s, 2.95, 6.2, 'Tik Teras + 9 Kiriş Pergola', 0.36, { 'font-weight': 700, fill: '#1c241e' });
-      txt(s, 2.95, 6.8, '47,0 m² Açık Lounge', 0.32, { fill: '#4a3d2e' });
+      txt(s, 2.95, 6.2, 'Teak Deck + 9-Beam Pergola', 0.35, { 'font-weight': 700, fill: '#1c241e' });
+      txt(s, 2.95, 6.8, '47.0 m² Sky Lounge', 0.32, { fill: '#4a3d2e' });
       rect(s, gx(4.65), 4.05, gx(6.75), 6.15, '#dfd1b8', { stroke: '#6e5d49', 'stroke-width': 0.05 });
       rect(s, gx(4.82), 4.22, gx(6.58), 5.98, COL.water);
-      txt(s, gx(5.7), 5.1, 'Jakuzi', 0.32, { fill: '#052b35', 'font-weight': 700 });
+      txt(s, gx(5.7), 5.1, 'Jacuzzi', 0.32, { fill: '#052b35', 'font-weight': 700 });
       for (let i = 0; i < 9; i++) {
         const y = 4.1 + i * 0.55;
         rect(s, gx(0.5), y, gx(4.2), y + 0.11, COL.timber, { opacity: 0.7 });
       }
       rect(s, gx(0.7), 13.3, gx(6.6), 15.0, COL.solar);
-      txt(s, cx, 14.15, 'Traverten Parapet Arkası Gizli Solar', 0.31, { fill: '#ffffff', 'font-weight': 600 });
+      txt(s, cx, 14.15, 'Concealed Solar behind Parapet', 0.31, { fill: '#ffffff', 'font-weight': 600 });
       rect(s, gx(0.0), 15.05, gx(3.1), 15.5, '#c9ae84', { stroke: '#8c582e', 'stroke-width': 0.06 });
-      txt(s, gx(1.55), 15.28, '+7,20 m LED Portal', 0.24, { fill: '#1c241e', 'font-weight': 700 });
+      txt(s, gx(1.55), 15.28, '+7.20 m LED Portal', 0.24, { fill: '#1c241e', 'font-weight': 700 });
     }
-    if (mode !== 'gf') txt(s, cx, 18.5, 'Servis Yolu Cephesi ↓', 0.40, { fill: 'var(--mute)' });
+    if (mode !== 'gf') txt(s, cx, 18.5, 'Road side ↓', 0.40, { fill: 'var(--mute)' });
     scalebar(s, 0, 19.9, 2, 0.4);
   }
   buildVillaPlan('gf', GF_ROOMS, 'gf');
   buildVillaPlan('ff', FF_ROOMS, 'ff');
   buildVillaPlan('rf', RF_ROOMS, 'rf');
 
-  // 4C. North Hotel Typical Floor (#apt) & Reference Glass-Front Rooftop Pool Floor (#apt-roof)
+  // 4C. North Hotel Typical Floor (#apt) & Glass-Front Rooftop Pool Floor (#apt-roof)
   const aptSvg = document.getElementById('apt');
   if (aptSvg) {
     aptSvg.setAttribute('viewBox', '-0.6 -3.2 36.8 16.6');
     aptSvg.style.color = 'var(--ink)';
-    txt(aptSvg, 17.8, -2.5, 'Ortak Havuz & Zeytin Bahçesi Cephesi ↑', 0.58, { fill: 'var(--pool)', 'font-weight': 700 });
+    txt(aptSvg, 17.8, -2.5, 'Garden & communal pool side ↑', 0.58, { fill: 'var(--pool)', 'font-weight': 700 });
     const U = [
-      [0, 4.8, 3, 6.9, 'Hol'], [3, 4.8, 5.2, 6.9, 'Banyo 1'], [5.2, 4.8, 7.4, 6.9, 'Banyo 2'],
-      [0, 0, 7.4, 4.8, 'Salon + Açık Mutfak'], [0, 6.9, 3.9, 10.8, 'Yatak Odası 1'], [3.9, 6.9, 7.4, 10.8, 'Yatak Odası 2'],
+      [0, 4.8, 3, 6.9, 'Hall'], [3, 4.8, 5.2, 6.9, 'Bath 1'], [5.2, 4.8, 7.4, 6.9, 'Bath 2'],
+      [0, 0, 7.4, 4.8, 'Living + Open Kitchen'], [0, 6.9, 3.9, 10.8, 'Bedroom 1'], [3.9, 6.9, 7.4, 10.8, 'Bedroom 2'],
     ];
     const place = (ux, flip) => U.map(([a, b, c, e, n]) => (flip ? [ux + 7.4 - c, b, ux + 7.4 - a, e, n] : [ux + a, b, ux + c, e, n]));
     const UX = [[0, true], [10.4, false], [17.8, true], [28.2, false]];
@@ -450,12 +439,12 @@
     rect(aptSvg, 0, -0.05, 35.6, 0.05, '#1c96c5');
     for (const cx of [7.4, 25.2]) {
       rect(aptSvg, cx, 0, cx + 3, 10.8, '#dfd1b8', { stroke: 'currentColor', 'stroke-width': 0.06 });
-      txt(aptSvg, cx + 1.5, 5.0, 'Traverten Aks', 0.40, { 'font-weight': 700, fill: '#1c241e' });
-      txt(aptSvg, cx + 1.5, 5.8, 'Merdiven + Asansör', 0.34, { fill: '#3d352a' });
+      txt(aptSvg, cx + 1.5, 5.0, 'Travertine Core', 0.39, { 'font-weight': 700, fill: '#1c241e' });
+      txt(aptSvg, cx + 1.5, 5.8, 'Stairs + Lift', 0.34, { fill: '#3d352a' });
     }
     UX.forEach(([ux], i) => {
-      txt(aptSvg, ux + 3.7, -0.75, 'Konsol Balkon 1,5 m', 0.38, { fill: '#3d352a' });
-      txt(aptSvg, ux + 3.7, 11.7, `Otel / Rezidans Süit ${i + 1} · 80 m²`, 0.48, { 'font-weight': 700 });
+      txt(aptSvg, ux + 3.7, -0.75, 'Cantilever Balcony 1.5 m', 0.38, { fill: '#3d352a' });
+      txt(aptSvg, ux + 3.7, 11.7, `Residence Suite ${i + 1} · 80 m²`, 0.48, { 'font-weight': 700 });
     });
     scalebar(aptSvg, 0, 12.6, 5, 0.45);
   }
@@ -464,31 +453,27 @@
   if (roofSvg) {
     roofSvg.setAttribute('viewBox', '-0.6 -2.4 37.2 16.4');
     roofSvg.style.color = 'var(--ink)';
-    txt(roofSvg, 18.0, -1.6, 'Güney Konsol Kenarı · Şeffaf Cam Önlü Sonsuzluk Çatı Havuzu ↑', 0.56, { fill: 'var(--pool)', 'font-weight': 700 });
+    txt(roofSvg, 18.0, -1.6, 'South Cantilever Edge · Glass-Front Infinity Rooftop Pool ↑', 0.56, { fill: 'var(--pool)', 'font-weight': 700 });
     rect(roofSvg, 0, 0, 36.0, 12.5, '#ede4d3', { stroke: 'currentColor', 'stroke-width': 0.1 });
     rect(roofSvg, 10.8, 0.1, 25.2, 12.4, '#c79a6b');
-    // Glass-front rooftop pool at front south edge (y=0..5.4) + East white square jacuzzi
     rect(roofSvg, 12.45, 0.15, 22.25, 5.5, COL.water, { stroke: '#ffffff', 'stroke-width': 0.16 });
     rect(roofSvg, 12.35, 0.0, 22.35, 0.22, '#7ce8ff');
-    txt(roofSvg, 17.35, 2.8, 'Cam Önlü Çatı Havuzu (9,8 × 5,4 m)', 0.48, { fill: '#ffffff', 'font-weight': 700 });
+    txt(roofSvg, 17.35, 2.8, 'Glass-Front Rooftop Pool (9.8 × 5.4 m)', 0.47, { fill: '#ffffff', 'font-weight': 700 });
     rect(roofSvg, 22.5, 2.1, 24.8, 4.45, '#ffffff', { stroke: '#1c241e', 'stroke-width': 0.08 });
     rect(roofSvg, 22.7, 2.3, 24.6, 4.25, COL.water);
-    txt(roofSvg, 23.65, 5.0, 'Kare Beyaz Jakuzi', 0.34, { fill: '#1c241e', 'font-weight': 700 });
-    // Green hedge parapet troughs
+    txt(roofSvg, 23.65, 5.0, 'White Jacuzzi', 0.34, { fill: '#1c241e', 'font-weight': 700 });
     rect(roofSvg, 7.2, 0.15, 12.15, 0.95, COL.hedge);
     rect(roofSvg, 22.5, 0.15, 28.8, 0.95, COL.hedge);
-    // 6 Loungers + 3 Parasols behind pool + Sky Bar
     for (let i = 0; i < 6; i++) rect(roofSvg, 12.65 + i * 1.68, 6.4, 13.37 + i * 1.68, 8.3, '#faf6ed', { stroke: '#6e5a42', 'stroke-width': 0.05 });
     for (const ux of [13.9, 17.3, 20.7]) el(roofSvg, 'circle', { cx: ux, cy: 9.2, r: 1.05, fill: '#f5efe2', stroke: '#8c6d46', 'stroke-width': 0.08 });
     rect(roofSvg, 21.2, 10.2, 24.9, 12.0, '#8a552c');
     txt(roofSvg, 23.05, 11.1, 'Sky Bar', 0.38, { fill: '#ffffff', 'font-weight': 700 });
-    // Symmetrical West & East Stepped Ibiza Penthouses + 9-Beam Teak Pergolas
     for (const [px0, pg0, lbl] of [[2.3, 2.35, 'Penthouse PH-1 (80 m²)'], [26.15, 29.3, 'Penthouse PH-2 (80 m²)']]){
       rect(roofSvg, px0, 2.0, px0 + 7.55, 12.3, 'var(--surface)', { stroke: 'currentColor', 'stroke-width': 0.1 });
       rect(roofSvg, pg0, 0.4, pg0 + 4.35, 4.85, '#b88352', { stroke: '#5c3614', 'stroke-width': 0.08 });
       for (let s = 0; s < 9; s++) rect(roofSvg, pg0 + 0.15 + s * 0.48, 0.4, pg0 + 0.27 + s * 0.48, 4.85, '#6e4119');
       txt(roofSvg, px0 + 3.8, 8.2, lbl, 0.46, { 'font-weight': 700 });
-      txt(roofSvg, pg0 + 2.18, 5.45, '9 Kirişli Tik Pergola', 0.34, { fill: 'var(--mute)' });
+      txt(roofSvg, pg0 + 2.18, 5.45, '9-Beam Teak Pergola', 0.34, { fill: 'var(--mute)' });
     }
     scalebar(roofSvg, 0, 13.2, 5, 0.45);
   }
@@ -497,14 +482,14 @@
   const barsEl = document.getElementById('bars');
   if (barsEl) {
     const AREA_DATA = [
-      ['16 Villa parseli (otopark + honlu traverten villa + özel havuz)', 2436, '#dfd1b8'],
-      ['Erişim yolları + otopark alanları (38 araç)', 1034, '#8b877f'],
-      ['Zeytin ağaçlı ortak bahçe, 5,5×25 m havuz & giriş peyzajı', 756, '#29b3cc'],
-      ['Kuzey otel / rezidans bloğu (cam önlü çatı havuzu & jakuzi dahil)', 489, '#a67648'],
-      ['Çevre ihata duvarları', 57, '#293423'],
+      ['16 Villa plots (carport + honed travertine villa + private pool)', 2436, '#dfd1b8'],
+      ['Access roads + parking stalls (38 cars total)', 1034, '#8b877f'],
+      ['Olive-tree communal garden, 5.5 × 25 m pool & entry landscaping', 756, '#29b3cc'],
+      ['North hotel / residence block (incl. glass-front rooftop pool)', 489, '#a67648'],
+      ['Perimeter boundary walls', 57, '#293423'],
     ];
     barsEl.innerHTML = AREA_DATA.map(([n, v, c]) =>
-      `<div class="bar"><span>${n}</span><i style="width:${(v / 2436 * 100).toFixed(1)}%;background:${c};outline:1px solid var(--line)"></i><span>${v.toLocaleString('tr-TR')} m² · %${Math.round(v / 4772 * 100)}</span></div>`
+      `<div class="bar"><span>${n}</span><i style="width:${(v / 2436 * 100).toFixed(1)}%;background:${c};outline:1px solid var(--line)"></i><span>${v.toLocaleString('en-US')} m² · ${Math.round(v / 4772 * 100)}%</span></div>`
     ).join('');
   }
 
@@ -512,7 +497,7 @@
   const canvas = document.getElementById('view');
   const loading = document.getElementById('loading');
   if (!canvas || !window.THREE) {
-    if (loading) loading.textContent = '3B görüntüleyici yüklenemedi; aşağıdaki 4K görselleri ve planları inceleyebilirsiniz.';
+    if (loading) loading.textContent = 'The 3D viewer could not load; explore the architectural gallery and floor plans below.';
     return;
   }
 
@@ -633,14 +618,14 @@
   document.querySelectorAll('.mood-pills button').forEach((b) => b.addEventListener('click', () => setMood(b.dataset.mood)));
 
   const VIEWS = [
-    ['Kuşbakışı Genel', 'Zakayo Residences · 4.772 m² Masterplan', '16 adet honlu traverten & 2700K LED portallı villa, zeytin ağaçlı avlu ve cam önlü otel çatı havuzu.', T(26, -42, 50), T(26, 46, 1)],
-    ['Villa Ön Cephe', 'Honlu Roma Traverteni & 2700K LED Giriş Portali', '7,20 m iki katlı gömme LED portal, 90° köşe dönüşlü koyu bronz camlar, basamaklı giriş ve SUV otoparkı.', T(-6.5, 20.6, 2.8), T(7.0, 22.4, 3.6)],
-    ['Otel Çatı Havuzu', 'Cam Ön Kenarlı Sonsuzluk Havuzu & Kare Beyaz Jakuzi', 'Güney konsol kenarında şeffaf cam duvarlı çatı havuzu, doğu bitişik jakuzi, 6 şezlong/3 şemsiye ve 2 tik pergolalı penthouse.', T(26, 51, 24.5), T(26, 84, 10.8)],
-    ['Ortak Havuz & Otel', '5,5 × 25 m Ortak Havuzdan Otele Bakış', 'İki yanda 2,25 m mahremiyet duvarları ve traverten villalar, karşıda parlayan cam önlü otel çatı havuzu.', T(26, 46.5, 2.6), T(26, 80, 6.2)],
-    ['Mahrem Arka Bahçe', 'Traverten Şelaleli Havuz & BBQ Veranda', '1,60×6,60 m özel havuz, adım taşlı çim, örtülü veranda ve 2,25 m çıtalı ceviz/yosun/LED mahremiyet duvarı.', T(19.8, 34.4, 4.0), T(14.5, 29.8, 1.8)],
-    ['Zeytin Avlu (%0 Görüş)', '1,70 m Yaya Göz Hizasından Ortak Bahçe', 'Zeytin ağaçlı yürüyüş yolundan 2,25 m mahremiyet duvarları sayesinde villa arka bahçeleri hiç görünmez.', T(25.2, 16.5, 1.70), T(22.8, 36.0, 1.85)],
-    ['Giriş & Nizamiye', 'Güney Güvenlikli Giriş & 12 Misafir Otoparkı', 'Honlu traverten güvenlik kulübesi, çift bariyer ve iki yanda 6+6 misafir otoparkı.', T(26, -14, 13), T(26, 16, 1.5)],
-    ['90° Dik Vaziyet', 'Ortofoto Vaziyet Görünüşü', '52,00 × 91,77 m parselin tam dik yerleşim görünümü.', T(26, 45.8, 138), T(26, 45.9, 0)],
+    ['Aerial Masterplan', 'Zakayo Residences · 4,772 m² Masterplan', '16 detached honed Roman travertine & 2700K LED portal villas, olive-tree courtyard, and glass-front hotel rooftop pool.', T(26, -42, 50), T(26, 46, 1)],
+    ['Villa Front Facade', 'Honed Roman Travertine & 2700K LED Portal', '7.20 m double-height recessed LED portal, 90° corner wrap-around dark-bronze glazing, floating steps, and SUV carport.', T(-6.5, 20.6, 2.8), T(7.0, 22.4, 3.6)],
+    ['Hotel Rooftop Pool', 'Glass-Front Infinity Pool & White Jacuzzi', 'South-edge glass-walled rooftop infinity pool, integrated east white jacuzzi, 6 loungers/3 parasols, and 2 teak-pergola penthouses.', T(26, 51, 24.5), T(26, 84, 10.8)],
+    ['Garden Pool & Hotel', '5.5 × 25 m Communal Pool Facing Hotel', 'Flanked by 2.25 m fluted walnut/moss/LED privacy walls and travertine villas, looking toward the glowing glass-front rooftop pool.', T(26, 46.5, 2.6), T(26, 80, 6.2)],
+    ['Private Backyard', 'Travertine Waterfall Pool & BBQ Veranda', '1.60 × 6.60 m private plunge pool, stepping-stone lawn, covered dining/BBQ veranda, and 2.25 m privacy wall.', T(19.8, 34.4, 4.0), T(14.5, 29.8, 1.8)],
+    ['Olive Courtyard (0% View)', 'Pedestrian Eye-Level (1.70 m) Privacy Check', 'Walking through the olive-tree garden, the 2.25 m fluted walnut & moss walls ensure 100% backyard privacy.', T(25.2, 16.5, 1.70), T(22.8, 36.0, 1.85)],
+    ['Gated Entrance', 'South Guardhouse & 12 Visitor Spaces', 'Central honed travertine guardhouse kiosk, dual barrier lanes, and 6 + 6 landscaped visitor stalls.', T(26, -14, 13), T(26, 16, 1.5)],
+    ['90° Top Plan', 'Nadir Orthographic Site View', 'True top-down architectural layout across the 52.00 × 91.77 m parcel.', T(26, 45.8, 138), T(26, 45.9, 0)],
   ];
 
   const vb = document.getElementById('views');
@@ -654,7 +639,7 @@
     cur = i;
     const [label, title, desc, p, t] = VIEWS[i];
     vb?.querySelectorAll('button[data-i]').forEach((b) => b.setAttribute('aria-pressed', Number(b.dataset.i) === i ? 'true' : 'false'));
-    if (cIdx) cIdx.textContent = `KAMERA ${i + 1} / ${VIEWS.length} · ${label.toUpperCase()}`;
+    if (cIdx) cIdx.textContent = `CAMERA ${i + 1} / ${VIEWS.length} · ${label.toUpperCase()}`;
     if (cTitle) cTitle.textContent = title;
     if (cDesc) cDesc.textContent = desc;
     if (instant || reduce) { camera.position.copy(p); controls.target.copy(t); tween = null; return; }
@@ -664,12 +649,12 @@
   function stopAuto() {
     if (autoT) { clearInterval(autoT); autoT = null; }
     const ab = document.getElementById('tour-auto');
-    if (ab) ab.textContent = '▶ Otomatik Tur';
+    if (ab) ab.textContent = '▶ Auto Tour';
   }
 
   if (vb) {
     vb.innerHTML = VIEWS.map((v, i) => `<button type="button" data-i="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">${v[0]}</button>`).join('')
-      + `<button type="button" id="tour-auto">▶ Otomatik Tur</button>`;
+      + `<button type="button" id="tour-auto">▶ Auto Tour</button>`;
     vb.addEventListener('click', (e) => {
       const b = e.target.closest('button[data-i]');
       if (b) { stopAuto(); go(Number(b.dataset.i)); }
@@ -679,7 +664,7 @@
         else {
           go((cur + 1) % VIEWS.length);
           autoT = setInterval(() => go((cur + 1) % VIEWS.length), 4200);
-          if (ab) ab.textContent = '⏸ Duraklat';
+          if (ab) ab.textContent = '⏸ Pause';
         }
       }
     });

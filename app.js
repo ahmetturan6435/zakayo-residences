@@ -1,13 +1,13 @@
 /* ==========================================================================
-   ZAKAYO RESIDENCES — Galeri, 4K Lightbox, CAD Pafta Çekmecesi & Tema Kontrolü
+   ZAKAYO RESIDENCES — Gallery, Lightbox, Drawing Set & Theme Controls
    ========================================================================== */
 (function () {
-  // 1. Açık / Koyu Tema Geçişi
+  // 1. Light / Dark Theme Toggle
   const themeBtn = document.getElementById('theme-toggle');
   const root = document.documentElement;
   function applyTheme(t) {
     root.setAttribute('data-theme', t);
-    if (themeBtn) themeBtn.textContent = t === 'dark' ? '☀ Açık Tema' : '☾ Koyu Tema';
+    if (themeBtn) themeBtn.textContent = t === 'dark' ? '☀ Light Mode' : '☾ Dark Mode';
     try { localStorage.setItem('zakayo-theme', t); } catch (_) {}
   }
   const saved = (() => { try { return localStorage.getItem('zakayo-theme'); } catch (_) { return null; } })();
@@ -16,7 +16,7 @@
     applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
   });
 
-  // 2. Hero Arka Plan Sahne Seçici
+  // 2. Hero Backdrop Switcher
   const heroBg = document.getElementById('hero-bg');
   document.querySelectorAll('.hero-scene-tabs button').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -26,7 +26,7 @@
     });
   });
 
-  // 3. 4K Galeri Kategori Filtresi
+  // 3. Gallery Category Filter
   const filterBtns = document.querySelectorAll('.filter-pills button');
   const cards = document.querySelectorAll('#gallery-grid .render-card');
   filterBtns.forEach((btn) => {
@@ -39,7 +39,7 @@
     });
   });
 
-  // 4. 4K Ultra-HD Tam Ekran Lightbox
+  // 4. Full-Screen Lightbox
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lb-img');
   const lbCap = document.getElementById('lb-cap');
@@ -66,81 +66,49 @@
   lb?.addEventListener('click', (e) => { if (e.target === lb) closeLB(); });
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLB(); });
 
-  // 5. Blender 5.3 OptiX 4K vs. Yapay Zeka Real-ESRGAN 4K Sürgüsü
-  const stage = document.getElementById('compare-stage');
-  const afterEl = document.getElementById('compare-after');
-  const lineEl = document.getElementById('compare-line');
-  const knobEl = document.getElementById('compare-knob');
-  const selEl = document.getElementById('compare-select');
-
-  function setSplit(pct) {
-    const p = Math.max(4, Math.min(96, pct));
-    if (afterEl) afterEl.style.clipPath = `inset(0 ${(100 - p).toFixed(2)}% 0 0)`;
-    if (lineEl) lineEl.style.left = p + '%';
-    if (knobEl) knobEl.style.left = p + '%';
-  }
-  if (stage) {
-    let drag = false;
-    const mv = (cx) => {
-      const r = stage.getBoundingClientRect();
-      setSplit(((cx - r.left) / r.width) * 100);
-    };
-    stage.addEventListener('pointerdown', (e) => { drag = true; mv(e.clientX); stage.setPointerCapture(e.pointerId); });
-    stage.addEventListener('pointermove', (e) => { if (drag) mv(e.clientX); });
-    stage.addEventListener('pointerup', () => { drag = false; });
-    setSplit(54);
-  }
-  selEl?.addEventListener('change', () => {
-    const base = selEl.value;
-    const bImg = document.getElementById('compare-before-img');
-    const aImg = document.getElementById('compare-after-img');
-    if (bImg) bImg.src = `assets/blender_4k/${base}_4K.jpg`;
-    if (aImg) aImg.src = `assets/renders_4k/${base}_4K.jpg`;
-  });
-
-  // 6. A-01 .. A-06 Ölçekli SVG Mimari Pafta Seçici
+  // 5. Scaled Vector Architectural Drawing Set (A-01 .. A-06)
   const SHEETS = [
     {
-      code: 'A-01 · ÖLÇEK 1:250', label: 'A-01 Vaziyet Planı',
-      title: 'Zakayo Residences Genel Vaziyet Planı (4.772 m²)',
-      desc: '52,00×91,77 m parsel üzerinde 16 honlu Roma traverteni & 2700K LED portallı müstakil villa, 2,25 m mahremiyet duvarları, zeytin ağaçlı ortak bahçe ve cam ön kenarlı otel çatı havuzu.',
-      svg: 'assets/plans/01_vaziyet_plani.svg',
-      specs: [['Toplam Arsa', '4.772 m² (52,00 × 91,77 m)'], ['16 Traverten Villa', '16 × 160 m² (17,65 × 8,625 m)'], ['Otel Çatı Havuzu', '9,80 × 5,40 m Cam Önlü + Jakuzi'], ['Peyzaj & Otopark', '%100 Zeytin (0 Palmiye) · 38 Araç']],
+      code: 'A-01 · SCALE 1:250', label: 'A-01 Master Site Plan',
+      title: 'Zakayo Residences Master Site Plan (4,772 m²)',
+      desc: '16 detached 90° honed Roman travertine villas on a 52.00 × 91.77 m gated parcel, 2.25 m fluted walnut & moss privacy walls, olive-tree courtyard, and glass-front hotel rooftop pool.',
+      svg: 'assets/plans/a01_master_site_plan.svg',
+      specs: [['Total Plot Area', '4,772 m² (52.00 × 91.77 m)'], ['16 Travertine Villas', '16 × 160 m² (17.65 × 8.625 m)'], ['Hotel Rooftop Pool', '9.80 × 5.40 m Glass-Front + Jacuzzi'], ['Landscape & Parking', 'Olive Gardens · 38 Parking Spaces']],
     },
     {
-      code: 'A-02 · ÖLÇEK 1:50', label: 'A-02 Villa Zemin Kat',
-      title: 'Villa_160 Zemin Kat, LED Portal Giriş & Mahrem Bahçe',
-      desc: 'LED aydınlatmalı 4 basamaklı traverten merdiven, iki katlı 2700K LED giriş portali, SUV otoparkı, 6,05 m koyu bronz sürme camlar, BBQ veranda, 1,6×6,6 m şelaleli özel havuz ve 2,25 m mahremiyet duvarı.',
-      svg: 'assets/plans/02_villa_zemin_kat.svg',
-      specs: [['Giriş Portali', 'H = 7,20 m + 2700K Gömme LED'], ['Panoramik Salon', '39,2 m² + 6,05 m Sürme Cam'], ['Özel Şelaleli Havuz', '1,60 × 6,60 m + Traverten Şelale'], ['Mahremiyet Sınırı', '2,25 m Çıtalı Ceviz + Yosun + LED']],
+      code: 'A-02 · SCALE 1:50', label: 'A-02 Villa Ground Floor',
+      title: 'Villa Ground Floor, Portal Entrance & Private Garden',
+      desc: '4-step illuminated travertine stairs, double-height 7.20 m entrance portal, integrated carport, 6.05 m dark-bronze sliding glass, covered outdoor dining veranda, 1.60 × 6.60 m waterfall plunge pool, and 2.25 m privacy wall.',
+      svg: 'assets/plans/a02_villa_ground_floor.svg',
+      specs: [['Entrance Portal', 'H = 7.20 m Honed Travertine'], ['Panoramic Living', '39.2 m² + 6.05 m Sliding Glass'], ['Private Plunge Pool', '1.60 × 6.60 m + Stone Waterfall'], ['Courtyard Boundary', '2.25 m Fluted Walnut & Moss Wall']],
     },
     {
-      code: 'A-03 · ÖLÇEK 1:50', label: 'A-03 Villa 1. Kat',
-      title: 'Villa_160 1. Kat (90° Honlu Traverten & Köşe Bronz Cam)',
-      desc: 'Keskin 90° honlu damarlı Roma traverteni 14,00×7,07 m üst kütle, iki katlı giriş galeri boşluğu, ön köşede 90° dönüşlü koyu bronz panoramik cam ve arkada 6,05 m ebeveyn süiti camı.',
-      svg: 'assets/plans/03_villa_birinci_kat.svg',
-      specs: [['Ebeveyn Süiti', '35,2 m² + Giyinme & Banyo'], ['Ön Köşe Süit', '23,8 m² + 90° Köşe Dönüşlü Cam'], ['Yatak Odası 3', '19,4 m² + Galeri Boşluğu'], ['Saçak Aydınlatma', 'Kesintisiz 2700K Lineer LED']],
+      code: 'A-03 · SCALE 1:50', label: 'A-03 Villa First Floor',
+      title: 'Villa First Floor (90° Travertine & Corner Bronze Glazing)',
+      desc: 'Crisp 90° vein-cut honed Roman travertine 14.00 × 7.07 m upper volume, double-height entry gallery void, 90° corner wrap-around dark-bronze panoramic glazing, and 6.05 m master suite windows.',
+      svg: 'assets/plans/a03_villa_first_floor.svg',
+      specs: [['Master Suite', '35.2 m² + Walk-In Closet & Bath'], ['Front Corner Suite', '23.8 m² + 90° Corner Glazing'], ['Bedroom 3', '19.4 m² + Atrium Gallery Void'], ['Balconies', 'Frameless Tempered Glass']],
     },
     {
-      code: 'A-04 · ÖLÇEK 1:50', label: 'A-04 Villa Çatı Terası',
-      title: 'Villa_160 Çatı Terası, Gizli Solar, Jakuzi & Tik Pergola',
-      desc: 'Ön cephede +7,20 m portal kulesi ve traverten parapet arkasında gizli güneş panelleri; arkada 47 m² tik teras, traverten jakuzi ve 9 kirişli tik pergola.',
-      svg: 'assets/plans/04_villa_cati_terasi.svg',
-      specs: [['Ön Teknik Bölge', 'Parapet Arkası Gizli Solar'], ['Arka Çatı Terası', '47,0 m² Tik Güverte + Jakuzi'], ['Üst Örtü', '9 Kirişli Doğal Tik Pergola'], ['Korkuluk', 'Çerçevesiz Temperli Cam']],
+      code: 'A-04 · SCALE 1:50', label: 'A-04 Villa Roof Terrace',
+      title: 'Villa Roof Terrace, Concealed Solar, Jacuzzi & Teak Pergola',
+      desc: 'Front +7.20 m portal cap and solar array concealed behind travertine parapets; rear 47.0 m² oiled teak sky lounge, travertine jacuzzi, and 9-beam teak slatted pergola.',
+      svg: 'assets/plans/a04_villa_roof_terrace.svg',
+      specs: [['Front Utility Zone', 'Concealed Solar behind Parapet'], ['Rear Sky Deck', '47.0 m² Oiled Teak + Jacuzzi'], ['Overhead Shading', '9-Beam Natural Teak Pergola'], ['Balustrades', 'Frameless Tempered Glass']],
     },
     {
-      code: 'A-05 · ÖLÇEK 1:100', label: 'A-05 Otel & Çatı Havuzu',
-      title: 'Kuzey Otel Bloğu & Cam Ön Kenarlı Çatı Havuzu + Jakuzi',
-      desc: 'Güney konsol kenarında şeffaf cam ön duvarlı sonsuzluk havuzu (9,8×5,4 m), doğu bitişiğinde kare beyaz jakuzi, havuz arkasında 6 şezlong + 3 şemsiye ve 2 tik pergolalı penthouse.',
-      svg: 'assets/plans/05_daire_kat_plani.svg',
-      specs: [['Cam Önlü Çatı Havuzu', '9,80 × 5,40 m (Güney Kenar)'], ['Çatı Jakuzisi', '2,27 × 2,35 m Kare Beyaz Jakuzi'], ['Güneşlenme Terası', '6 Şezlong + 3 Şemsiye + Sky Bar'], ['2 Penthouse', '2 × 80 m² + 9 Kiriş Tik Pergola']],
+      code: 'A-05 · SCALE 1:100', label: 'A-05 Hotel & Rooftop Pool',
+      title: 'North Hotel Block & Glass-Front Rooftop Pool + Jacuzzi',
+      desc: 'South cantilever edge transparent glass-front infinity pool (9.80 × 5.40 m), adjacent east white square jacuzzi, 6 sun loungers + 3 parasols + Sky Bar behind the pool, and 2 symmetrical teak-pergola penthouses.',
+      svg: 'assets/plans/a05_hotel_rooftop_pool_plan.svg',
+      specs: [['Glass-Front Pool', '9.80 × 5.40 m (South Edge)'], ['Rooftop Jacuzzi', '2.27 × 2.35 m White Square Tub'], ['Sun Deck Layout', '6 Loungers + 3 Parasols + Sky Bar'], ['2 Penthouses', '2 × 80 m² + 9-Beam Teak Pergolas']],
     },
     {
-      code: 'A-06 · ÖLÇEK 1:100', label: 'A-06 Kesit & Mahremiyet',
-      title: 'Boyuna Mimari Kesit (A–A) & %0 Arka Bahçe Görüş Kanıtı',
-      desc: 'Ortak bahçe yürüyüş yolundaki 1,70 m göz hizalı yayanın 2,25 m çıtalı ceviz + yosun + LED mahremiyet duvarı sayesinde villa arka bahçesini %0 gördüğünü doğrulayan kesit.',
-      svg: 'assets/plans/06_mimari_kesit_cephe.svg',
-      specs: [['Kat Kotları', '±0,00 / +3,35 / +6,65 / +7,20 m'], ['Yaya Göz Kotu', '+1,70 m (Zeytin Bahçesi Yolu)'], ['Duvar Yüksekliği', '+2,25 m Opak Çıtalı + Yosun'], ['Arka Bahçe Görüşü', '%0 (Tam Mahremiyet)']],
+      code: 'A-06 · SCALE 1:100', label: 'A-06 Section & Privacy',
+      title: 'Longitudinal Section (A–A) & Sightline Privacy Analysis',
+      desc: 'Architectural elevation levels (±0.00 / +3.35 / +6.65 / +7.20 m) demonstrating that a 1.70 m pedestrian walking along the communal garden path has 0% visibility into the private villa backyard behind the 2.25 m wall.',
+      svg: 'assets/plans/a06_privacy_section.svg',
+      specs: [['Elevation Levels', '±0.00 / +3.35 / +6.65 / +7.20 m'], ['Pedestrian Eye Level', '+1.70 m (Communal Garden Path)'], ['Privacy Wall Height', '+2.25 m Opaque Fluted + Moss'], ['Backyard Visibility', '0% (Complete Visual Privacy)']],
     },
   ];
 
